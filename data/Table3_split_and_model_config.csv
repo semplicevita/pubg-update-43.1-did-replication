@@ -1,0 +1,8 @@
+Category,Model / Split Item,Input Features,Key Configuration & Hyperparameters,Remarks
+Data Split,Match-ID SHA-256 8:1:1,"9,817 matches (786,354 fights)","Train 633,003 (7,894) / Val 74,366 (933) / Test 78,985 (990)",0 cross-split match overlap
+Main Model,Main Logistic Regression,7 categoricals (3-way interaction),"36 params, unregularized (L2 = 0), tol = 1e-8",Main DiD & 100% full refit
+Extended Linear,Extended Logistic Regression,7 categoricals + covariate 2-way,"76 params, unregularized MLE (Dist×Body, Dist×HP, Body×HP)",Linear interaction benchmark
+Sensitivity Linear,Armor-Controlled Logistic,Base 7 + reconstructed Vest/Helmet,"42 params, unregularized MLE (Vest 0–3, Helmet 0–3)",Equipment confounding check
+Tree Comp. 1,Random Forest (RF),Same 7 categoricals (S-learner),"100 trees, maxDepth 10, minLeaf 50, featSub sqrt(p)",Distributed tree baseline
+Tree Comp. 2,Basic GBDT,Same 7 categoricals (S-learner),"60 iter, maxDepth 6, lr 0.1, subsample 0.8, minLeaf 50",Default regularized S-learner
+Tree Comp. 3,Unreg. HistGBT (S / T),Same 7 categoricals (S/T) & 3-stage,"200 iter, depth 8, 31 leaves, lr 0.05, minLeaf 50, L2 = 0",Early stop off; S vs. 4-cell T

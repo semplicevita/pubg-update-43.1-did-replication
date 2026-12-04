@@ -1,0 +1,14 @@
+Category,Metric,Pre-Patch,Post-Patch,Change
+LMG Adoption,Pickup rate (%),31.42,21.39,-10.03 pp (-31.9%)
+LMG Adoption,Overall usage rate (%),21.76,13.09,-8.66 pp (-39.8%)
+LMG Adoption,"Use | Pickup (All LMG, %)",69.24,61.20,-8.03 pp (-11.6%)
+Individual LMG,"Pickup rate (RPD, %)",20.75,12.33,-8.43 pp (-40.6%)
+Individual LMG,"Pickup rate (M249, %)",13.07,9.86,-3.21 pp (-24.6%)
+Individual LMG,"Pickup rate (MG3, %)",0.85,0.88,+0.03 pp (+2.9%)
+Individual LMG,"Use | Pickup (RPD, %)",68.56,58.95,-9.61 pp (-14.0%)
+Individual LMG,"Use | Pickup (M249, %)",57.90,55.23,-2.68 pp (-4.6%)
+Individual LMG,"Use | Pickup (MG3, %)",80.31,80.26,-0.05 pp (-0.1%)
+AR Control,Overall usage rate (%),50.18,56.11,+5.93 pp (+11.8%)
+Opportunity,LMG first valid hits (/100 matches),"2,603.2","1,399.0","-1,204.2 (-46.3%)"
+Opportunity,AR first valid hits (/100 matches),"5,373.5","6,167.1",+793.6 (+14.8%)
+Outcome,LMG total knocks (/100 matches),"1,193.7",634.1,-559.6 (-46.9%)

@@ -1,0 +1,28 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & environment
+.env
+.env.*
+
+# Downloaded PUBG Developer API raw archives & derived datasets (do NOT commit/redistribute)
+raw_telemetry/
+derived_data/
+outputs/
+*.parquet
+*.json.gz
+!data/synthetic_fixture/*.json.gz
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

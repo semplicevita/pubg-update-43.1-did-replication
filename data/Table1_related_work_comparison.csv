@@ -1,0 +1,8 @@
+Study,Data Source & Scale,Analysis Unit & Outcome,Primary Objective,Model & Covariate Control
+[3] PUBG (2018),"Community stat tables; 1,000 synthetic rows; 12 players (120 games)",Static gunfight scenarios,Engagement recommendation,Static stat table; single ANN
+[1] PUBG (2021),>300k Steam user reviews,Review documents,Pre/post update sentiment tracking,Topic modeling & sentiment analysis
+[6] PUBG (2025),Kaggle match-end summary logs,Match (final placement),Match rank prediction,Summary-feature ML prediction
+[13] LoL (2021),Public match logs (4 patches),Match (win/loss),Heterogeneous patch effect analysis,Causal Tree (match win rate)
+[17] CS:GO (2025),High-tick Dust 2 match demos,Round & individual death,Gunfight/death prediction comparison,Single map; Logistic vs. XGBoost
+[14] LoL (2026),Riot public API match records,Match (win/loss),Win-loss prediction & factor analysis,Tier-stratified; 5 ML models & SHAP
+This Study (PUBG),"Official Telemetry API (10,116 matches, 786,354 fights)",Individual gunfight (10 s knock after 1st hit),Covariate-controlled patch effect estimation,"5-covariate control, AR-control DiD, Logistic vs. Trees"

@@ -1,0 +1,5 @@
+Case,Key Raw Damage Log Fields,Transformed Input Features,Label / Filter Decision,Main Model Pred.
+Case 1 (Included),"RPD, TorsoShot, HP 100.0, Erangel Competitive","LMG, Post, 60.9 m (50–100 m), Torso, HP >= 99.5",Knock at +1.75 s (Y = 1),26.90% (z = -0.9997)
+Case 2 (Included),"AUG, HeadShot, HP 100.0, Taego Competitive","AR, Post, 51.9 m (50–100 m), Head, HP >= 99.5",Knock at +1.44 s (Y = 1),31.63% (z = -0.7709)
+Case 3 (Included),"RPD, TorsoShot, HP 100.0, Sanhok Official","LMG, Post, 50.0 m (50–100 m), Torso, HP >= 99.5",No knock in 10 s (Y = 0),28.63% (z = -0.9132)
+Case 4 (Excluded),"M16A4, TorsoShot, HP 82.0, AI bot victim (ai.*), Erangel Official",Dropped: violates human PvP enemy filter,Excluded from dataset,—

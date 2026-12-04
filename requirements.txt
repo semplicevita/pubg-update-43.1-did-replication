@@ -1,0 +1,12 @@
+# Core scientific stack for full modeling & robustness scripts (02 & 03 --engine sklearn)
+# Note: src/00_collect_pubg_telemetry.py, src/01_build_combat_dataset.py,
+#       and src/04_verify_paper_results.py run with Python 3.10+ standard library only.
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+scipy>=1.11,<2.0
+scikit-learn>=1.4,<2.0
+statsmodels>=0.14,<1.0
+pyarrow>=15.0
+
+# Optional: only required for src/03_nonlinear_and_auc_ablation.py --engine spark
+# pyspark==3.5.9

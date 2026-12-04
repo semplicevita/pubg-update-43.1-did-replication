@@ -1,0 +1,55 @@
+damage_causer_name,weapon_class,display_name,care_package
+WeapACE32_C,AR,ACE32,0
+WeapAK47_C,AR,AKM,0
+WeapAUG_C,AR,AUG A3,0
+WeapBerylM762_C,AR,Beryl M762,0
+WeapDuncansHK416_C,AR,M416 (Variant),0
+WeapFamasG2_C,AR,FAMAS G2,1
+WeapG36C_C,AR,G36C,0
+WeapGroza_C,AR,Groza,1
+WeapHK416_C,AR,M416,0
+WeapK2_C,AR,K2,0
+WeapLunchmeatsAK47_C,AR,AKM (Variant),0
+WeapM16A4_C,AR,M16A4,0
+WeapMk47Mutant_C,AR,Mk47 Mutant,0
+WeapQBZ95_C,AR,QBZ95,0
+WeapSCAR-L_C,AR,SCAR-L,0
+WeapDragunov_C,DMR,Dragunov,0
+WeapFNFal_C,DMR,SLR,0
+WeapMadsQBU88_C,DMR,QBU (Variant),0
+WeapMini14_C,DMR,Mini 14,0
+WeapMk12_C,DMR,Mk12,0
+WeapMk14_C,DMR,Mk14 EBR,1
+WeapQBU88_C,DMR,QBU,0
+WeapSKS_C,DMR,SKS,0
+WeapVSS_C,DMR,VSS,0
+WeapDesertEagle_C,HG,Deagle,0
+WeapG18_C,HG,P18C,0
+WeapM1911_C,HG,P1911,0
+WeapM9_C,HG,P92,0
+WeapNagantM1895_C,HG,R1895,0
+Weapvz61Skorpion_C,HG,Skorpion,0
+WeapM249_C,LMG,M249,0
+WeapMG3_C,LMG,MG3,1
+WeapRPD_C,LMG,RPD,0
+WeapBerreta686_C,SG,S686,0
+WeapDP12_C,SG,DBS,1
+WeapOriginS12_C,SG,O12,0
+WeapSaiga12_C,SG,S12K,0
+WeapSawnoff_C,SG,Sawed-Off,0
+WeapWinchester_C,SG,S1897,0
+WeapJS9_C,SMG,JS9,0
+WeapMP5K_C,SMG,MP5K,0
+WeapMP9_C,SMG,MP9,0
+WeapP90_C,SMG,P90,1
+WeapThompson_C,SMG,Tommy Gun,0
+WeapUMP_C,SMG,UMP45,0
+WeapUZI_C,SMG,Micro UZI,0
+WeapVector_C,SMG,Vector,0
+WeapAWM_C,SR,AWM,1
+WeapJuliesKar98k_C,SR,Kar98k (Variant),0
+WeapKar98k_C,SR,Kar98k,0
+WeapL6_C,SR,Lynx AMR,1
+WeapM24_C,SR,M24,0
+WeapMosinNagant_C,SR,Mosin-Nagant,0
+WeapWin94_C,SR,Win94,0

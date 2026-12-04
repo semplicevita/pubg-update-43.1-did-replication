@@ -1,0 +1,11 @@
+Panel,Model,Test AUC,Acc. (%),LogLoss / ECE,DiD (pp: 50–100 / 100–200 / 50 m+) or ΔAUC
+Panel A (7 Cat.),Main Logistic (36p),0.6429,61.89,0.6395 / 0.0113,-2.43 / -3.66 / -2.73 (Reference)
+Panel A (7 Cat.),Extended Logistic (76p),0.6483,62.07,0.6362 / 0.0046,-2.30 / -3.40 / -2.56 (Stable)
+Panel A (7 Cat.),"Random Forest (RF, S-learner)",0.6484,62.02,0.6391 / 0.0132,-0.17 / -0.40 / -0.23 (93% shrunk)
+Panel A (7 Cat.),Basic GBDT (S-learner),0.6486,62.08,0.6361 / 0.0035,-1.48 / -2.94 / -1.81 (39% shrunk)
+Panel A (7 Cat.),Unreg. HistGBT (S-learner),0.6493,62.13,0.6358 / 0.0036,-1.89 / -3.21 / -2.16 (22% shrunk)
+Panel A (7 Cat.),Unreg. HistGBT (4-cell T-learner),0.6481,62.01,0.6365 / 0.0034,-2.56 / -3.63 / -2.80 (Recovered)
+Panel B (3-Stage),Stage 1: Cont. Dist/HP (HistGBT),0.6609,62.74,0.6287 / 0.0034,+0.0116 vs. prev. (p = 2.06e-44)
+Panel B (3-Stage),Stage 2: + Armor Tiers (Logit 42p),0.6608,63.41,0.6321 / 0.0098,-2.91 / -3.95 / -3.15 (+0.0180 vs. Main)
+Panel B (3-Stage),Stage 2: + Armor Tiers (HistGBT),0.6781,64.35,0.6204 / 0.0037,+0.0173 vs. prev. (p = 7.30e-63)
+Panel B (3-Stage),Stage 3: + Weapon/Dmg0 (11 static),0.6799,64.40,0.6189 / 0.0040,+0.0018 vs. prev. (p = 1.51e-7)
